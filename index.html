@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JB All Game</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#009dff,#001220,#000000);
+    overflow:hidden;
+}
+
+/* Efek bulatan blur */
+body::before,
+body::after{
+    content:'';
+    position:absolute;
+    border-radius:50%;
+    filter:blur(100px);
+}
+
+body::before{
+    width:300px;
+    height:300px;
+    background:#00aaff;
+    top:-80px;
+    left:-80px;
+}
+
+body::after{
+    width:250px;
+    height:250px;
+    background:#0044ff;
+    bottom:-80px;
+    right:-80px;
+}
+
+.container{
+    text-align:center;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    padding:50px 30px;
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,0.15);
+    box-shadow:0 0 30px rgba(0,170,255,0.3);
+    animation:muncul 1.2s ease;
+    z-index:2;
+}
+
+@keyframes muncul{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.decor{
+    font-size:22px;
+    color:#4fc3ff;
+    margin-bottom:10px;
+    letter-spacing:5px;
+}
+
+h1{
+    color:white;
+    font-size:42px;
+    text-shadow:
+        0 0 10px #00aaff,
+        0 0 20px #00aaff,
+        0 0 40px #00aaff;
+    margin-bottom:15px;
+}
+
+.line{
+    width:120px;
+    height:4px;
+    margin:15px auto 25px;
+    border-radius:10px;
+    background:linear-gradient(to right,#00aaff,white,#00aaff);
+}
+
+p{
+    color:#d6eaff;
+    margin-bottom:30px;
+    font-size:16px;
+}
+
+.btn{
+    display:block;
+    width:260px;
+    margin:15px auto;
+    padding:15px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    border-radius:15px;
+    transition:.3s;
+    background:linear-gradient(45deg,#008cff,#00c6ff);
+    box-shadow:0 0 15px rgba(0,170,255,.5);
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px rgba(0,170,255,.9);
+}
+
+.footer{
+    margin-top:25px;
+    color:#9fcfff;
+    font-size:13px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    
+    <div class="decor">✦ ✧ ✦</div>
+
+    <h1>SELAMAT DATANG</h1>
+
+    <div class="line"></div>
+
+    <p>Di Website JB All Game By Scout 🚀</p>
+
+    <a class="btn" href="https://chat.whatsapp.com/DMWGuslUAkK0qtA2xejEwN?s=cl&p=a&mlu=4&amv=3" target="_blank">
+        JB ALL GAME BY SCOUT
+    </a>
+
+    <a class="btn" href="https://whatsapp.com/channel/0029Vb8EcyA30LKMSfful535" target="_blank">
+        Testi Jb All Game By Scout
+    </a>
+
+    <div class="footer">
+        ⚡ JB ALL GAME CBY SCOUT ⚡
+    </div>
+
+</div>
+
+</body>
+</html>
